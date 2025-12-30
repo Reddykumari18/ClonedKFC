@@ -1,0 +1,274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Top navbar */
+.top-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 60px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  position: relative; /* ✅ ADD THIS */
+}
+
+/* Left section */
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #e4002b;
+}
+
+.nav-item {
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Right section */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.location-text {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  color: #6f6f6f;
+}
+
+.location-btn {
+  background-color: #202124;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signin {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.bucket {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Order bar */
+.order-bar {
+  background-color: #1c1c1c;
+  color: white;
+  padding: 14px 60px;
+  display: flex;
+  justify-content: center;   /* CENTER horizontally */
+  align-items: center;       /* CENTER vertically */
+  gap: 24px;                 /* space between text & button */
+}
+
+.order-text {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.order-btn {
+  background-color: #e4002b;
+  color: white;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.menu-container {
+  padding: 40px 80px;
+  background: #f8f7f5;
+}
+
+.menu-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-auto-rows: 220px;
+  gap: 24px;
+}
+
+.menu-card {
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: scale(1.02);
+}
+
+.menu-card p {
+  background: white;
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+/* Big left card */
+.menu-card.big {
+  grid-row: span 2;
+}
+.deals-container {
+  padding: 40px 60px;
+  background-color: #ffffff;
+}
+
+.deals-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Vertical list */
+.deals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Each deal row */
+.deal-item {
+  display: flex;
+  align-items: center;
+  background: #f8f7f5;
+  padding: 20px;
+  gap: 25px;
+}
+
+/* Coupon image */
+.deal-item img {
+  width: 200px;
+  height: auto;
+}
+
+/* Text info */
+.deal-info {
+  flex: 1;
+}
+
+.deal-info h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.deal-info p {
+  margin: 8px 0;
+  color: gray;
+}
+
+.view {
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Button */
+.apply-btn {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.apply-btn:hover {
+  background: #000;
+}
+.footer {
+  background-color: #1c1c1c;
+  color: white;
+  padding: 50px 60px 20px;
+  font-size: 14px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-col p {
+  margin: 6px 0;
+  cursor: pointer;
+  color: #d1d1d1;
+}
+
+.footer-col p:hover {
+  color: white;
+}
+
+/* App buttons */
+.store-buttons img {
+  width: 130px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.socials span {
+  margin-left: 15px;
+  cursor: pointer;
+  color: #d1d1d1;
+}
+
+.socials span:hover {
+  color: white;
+}
+
+.location {
+  font-weight: bold;
+}
